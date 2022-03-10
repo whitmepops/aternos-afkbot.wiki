@@ -1,0 +1,1 @@
+What does it mean to replace the config with the server? I'm just confused.
